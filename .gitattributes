@@ -1,0 +1,12 @@
+# Normalize line endings for text files
+* text=auto eol=lf
+
+# Binary files: never touch
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pkl binary
+*.db binary

@@ -1,0 +1,501 @@
+ticket_id,issue_text,issue_type,affected_users,service_down,repeated_issue,waiting_hours,business_impact,vip_customer,previous_tickets,escalate
+1001,Office internet keeps disconnecting for multiple users This has happened before.,network,8,0,1,6,5,0,1,0
+1002,Several employees are locked out of their accounts,account,50,0,0,6,3,1,0,0
+1003,Software update failed and the app will not start The service is currently unavailable.,software,5,1,0,1,10,0,5,1
+1004,Cannot connect to the company server This has happened before.,network,50,0,1,24,3,0,1,1
+1005,Cannot connect to the company server,network,1,0,0,8,7,1,5,0
+1006,Employee laptop will not power on This has happened before.,hardware,1,0,1,1,4,0,3,0
+1007,Office internet keeps disconnecting for multiple users The service is currently unavailable.,network,12,1,0,2,2,0,0,0
+1008,Software update failed and the app will not start This has happened before.,software,5,0,1,1,10,0,7,0
+1009,Cannot connect to the company server,network,12,0,0,6,5,0,0,0
+1010,New version of the software is not loading This has happened before.,software,12,0,1,24,9,0,0,1
+1011,Printer is offline and the team cannot print This has happened before.,hardware,20,0,1,6,3,0,1,0
+1012,Keyboard and mouse stop responding The service is currently unavailable.,hardware,50,1,0,8,7,0,0,1
+1013,User cannot log in after resetting the password This has happened before.,account,8,0,1,2,8,0,1,0
+1014,Desktop application freezes every few minutes,software,3,0,0,3,10,0,3,1
+1015,Two-factor authentication code is not arriving The service is currently unavailable. This has happened before.,account,30,1,1,5,1,0,1,1
+1016,Software update failed and the app will not start,software,8,0,0,2,7,0,2,0
+1017,User cannot log in after resetting the password,account,30,0,0,4,4,0,10,0
+1018,Network is very slow during business hours This has happened before.,network,8,0,1,1,1,0,5,0
+1019,Wi-Fi is unavailable on one floor The service is currently unavailable. This has happened before.,network,20,1,1,12,9,0,0,1
+1020,Password reset link does not work This has happened before.,account,80,0,1,6,9,0,0,1
+1021,User cannot log in after resetting the password,account,80,0,0,1,5,0,0,0
+1022,Keyboard and mouse stop responding This has happened before.,hardware,1,0,1,3,1,0,0,0
+1023,Network is very slow during business hours This has happened before.,network,30,0,1,2,7,0,10,0
+1024,Cannot connect to the company server,network,5,0,0,4,6,0,0,0
+1025,Password reset link does not work This has happened before.,account,50,0,1,2,4,1,1,0
+1026,Password reset link does not work This has happened before.,account,2,0,1,1,8,0,0,0
+1027,Application crashes when opening a customer record This has happened before.,software,50,0,1,5,10,0,7,1
+1028,VPN connection fails and users cannot access internal systems This has happened before.,network,2,0,1,24,5,0,10,0
+1029,User cannot log in after resetting the password,account,20,0,0,2,4,0,4,0
+1030,Application crashes when opening a customer record The service is currently unavailable. This has happened before.,software,2,1,1,4,8,0,1,1
+1031,Monitor is flickering and becomes unusable This has happened before.,hardware,20,0,1,1,2,0,5,0
+1032,Monitor is flickering and becomes unusable This has happened before.,hardware,2,0,1,2,8,0,3,0
+1033,Users get an error when saving their work,software,1,0,0,4,7,0,2,0
+1034,Several employees are locked out of their accounts,account,1,0,0,1,5,0,0,0
+1035,User cannot log in after resetting the password,account,1,0,0,1,5,0,5,0
+1036,New version of the software is not loading,software,1,0,0,24,1,1,2,0
+1037,Software update failed and the app will not start This has happened before.,software,1,0,1,8,10,0,7,1
+1038,Several office computers are overheating,hardware,12,0,0,5,2,0,7,0
+1039,Password reset link does not work This has happened before.,account,1,0,1,4,7,0,3,0
+1040,Users get an error when saving their work,software,1,0,0,10,7,0,1,0
+1041,VPN connection fails and users cannot access internal systems This has happened before.,network,80,0,1,1,2,0,2,0
+1042,Wi-Fi is unavailable on one floor This has happened before.,network,30,0,1,10,10,1,1,0
+1043,Monitor is flickering and becomes unusable This has happened before.,hardware,5,0,1,6,5,0,2,0
+1044,VPN connection fails and users cannot access internal systems The service is currently unavailable.,network,5,1,0,2,7,1,0,0
+1045,Several employees are locked out of their accounts This has happened before.,account,1,0,1,24,10,1,2,1
+1046,Several office computers are overheating,hardware,8,0,0,1,10,0,0,0
+1047,Printer is offline and the team cannot print,hardware,5,0,0,3,1,0,3,0
+1048,Several employees are locked out of their accounts,account,3,0,0,24,10,0,2,0
+1049,New version of the software is not loading The service is currently unavailable. This has happened before.,software,80,1,1,2,5,0,7,1
+1050,Password reset link does not work This has happened before.,account,3,0,1,3,7,1,2,0
+1051,Keyboard and mouse stop responding This has happened before.,hardware,1,0,1,2,10,0,4,0
+1052,Monitor is flickering and becomes unusable,hardware,2,0,0,1,1,0,10,0
+1053,Software update failed and the app will not start,software,80,0,0,1,3,0,1,0
+1054,Employee laptop will not power on This has happened before.,hardware,12,0,1,24,2,1,0,0
+1055,Office internet keeps disconnecting for multiple users,network,1,0,0,10,10,0,1,0
+1056,Software update failed and the app will not start This has happened before.,software,2,0,1,12,8,0,2,0
+1057,Keyboard and mouse stop responding,hardware,2,0,0,2,1,0,1,0
+1058,Network is very slow during business hours,network,8,0,0,3,1,0,3,0
+1059,Keyboard and mouse stop responding,hardware,20,0,0,2,9,0,10,1
+1060,Keyboard and mouse stop responding The service is currently unavailable.,hardware,2,1,0,24,9,0,1,1
+1061,Password reset link does not work The service is currently unavailable.,account,3,1,0,2,5,0,3,0
+1062,Office internet keeps disconnecting for multiple users The service is currently unavailable.,network,8,1,0,5,10,0,3,1
+1063,Two-factor authentication code is not arriving The service is currently unavailable. This has happened before.,account,50,1,1,10,10,0,2,1
+1064,Wi-Fi is unavailable on one floor The service is currently unavailable.,network,12,1,0,10,2,1,2,1
+1065,Printer is offline and the team cannot print,hardware,12,0,0,2,1,0,5,0
+1066,Employee laptop will not power on This has happened before.,hardware,2,0,1,24,6,0,7,0
+1067,Password reset link does not work This has happened before.,account,8,0,1,1,10,0,4,0
+1068,New version of the software is not loading,software,20,0,0,24,9,0,0,1
+1069,Wi-Fi is unavailable on one floor The service is currently unavailable.,network,1,1,0,24,5,1,2,1
+1070,Software update failed and the app will not start,software,3,0,0,8,2,0,0,0
+1071,Several employees are locked out of their accounts,account,1,0,0,5,9,0,7,0
+1072,Cannot connect to the company server This has happened before.,network,12,0,1,3,8,0,1,0
+1073,User account appears to be disabled This has happened before.,account,30,0,1,3,9,0,10,1
+1074,Office internet keeps disconnecting for multiple users The service is currently unavailable.,network,1,1,0,24,3,0,0,1
+1075,Two-factor authentication code is not arriving,account,3,0,0,6,2,0,2,1
+1076,Application crashes when opening a customer record,software,1,0,0,1,5,0,5,0
+1077,New version of the software is not loading This has happened before.,software,50,0,1,8,3,1,2,0
+1078,Office internet keeps disconnecting for multiple users,network,5,0,0,3,6,0,3,0
+1079,Employee laptop will not power on,hardware,3,0,0,3,9,1,1,0
+1080,Software update failed and the app will not start,software,2,0,0,1,8,1,7,0
+1081,Keyboard and mouse stop responding This has happened before.,hardware,5,0,1,1,6,0,10,0
+1082,Users get an error when saving their work,software,8,0,0,1,3,0,0,0
+1083,Printer is offline and the team cannot print,hardware,1,0,0,2,2,0,2,0
+1084,Users get an error when saving their work,software,80,0,0,1,5,0,7,0
+1085,Monitor is flickering and becomes unusable This has happened before.,hardware,30,0,1,3,2,0,0,0
+1086,Keyboard and mouse stop responding This has happened before.,hardware,50,0,1,8,7,1,10,1
+1087,Employee laptop will not power on,hardware,12,0,0,8,3,0,10,0
+1088,Software update failed and the app will not start This has happened before.,software,1,0,1,3,5,0,7,0
+1089,Wi-Fi is unavailable on one floor,network,3,0,0,24,10,0,0,0
+1090,Cannot connect to the company server The service is currently unavailable.,network,50,1,0,8,6,1,10,1
+1091,New version of the software is not loading,software,1,0,0,1,3,0,4,0
+1092,Application crashes when opening a customer record,software,30,0,0,1,10,1,4,1
+1093,Office internet keeps disconnecting for multiple users,network,1,0,0,24,2,0,1,0
+1094,Application crashes when opening a customer record This has happened before.,software,20,0,1,5,9,0,2,1
+1095,Wi-Fi is unavailable on one floor The service is currently unavailable. This has happened before.,network,80,1,1,8,4,0,5,1
+1096,Cannot connect to the company server,network,2,0,0,6,8,0,1,0
+1097,Users get an error when saving their work,software,3,0,0,1,8,0,2,0
+1098,Printer is offline and the team cannot print The service is currently unavailable. This has happened before.,hardware,1,1,1,4,7,0,10,1
+1099,New version of the software is not loading This has happened before.,software,12,0,1,2,8,0,4,0
+1100,Printer is offline and the team cannot print,hardware,1,0,0,4,6,0,4,0
+1101,Several office computers are overheating,hardware,20,0,0,10,3,0,2,0
+1102,Application crashes when opening a customer record This has happened before.,software,5,0,1,2,1,0,0,0
+1103,Network is very slow during business hours This has happened before.,network,5,0,1,2,3,1,0,0
+1104,User account appears to be disabled The service is currently unavailable.,account,3,1,0,6,2,1,2,0
+1105,Several office computers are overheating,hardware,20,0,0,5,3,0,0,0
+1106,Office internet keeps disconnecting for multiple users This has happened before.,network,80,0,1,6,9,0,1,1
+1107,Network is very slow during business hours This has happened before.,network,12,0,1,6,9,0,1,1
+1108,User cannot log in after resetting the password,account,3,0,0,2,9,0,5,0
+1109,Software update failed and the app will not start,software,12,0,0,2,6,0,0,0
+1110,New version of the software is not loading,software,1,0,0,3,8,0,3,0
+1111,Printer is offline and the team cannot print,hardware,5,0,0,10,4,0,0,0
+1112,Printer is offline and the team cannot print,hardware,8,0,0,8,1,0,10,0
+1113,User account appears to be disabled,account,2,0,0,12,10,0,2,0
+1114,Application crashes when opening a customer record,software,2,0,0,6,5,0,1,0
+1115,Keyboard and mouse stop responding The service is currently unavailable.,hardware,1,1,0,2,4,0,10,0
+1116,Office internet keeps disconnecting for multiple users This has happened before.,network,50,0,1,4,8,0,7,1
+1117,Office internet keeps disconnecting for multiple users This has happened before.,network,80,0,1,1,9,0,4,1
+1118,Software update failed and the app will not start The service is currently unavailable.,software,80,1,0,3,8,1,7,1
+1119,Several office computers are overheating The service is currently unavailable. This has happened before.,hardware,30,1,1,6,9,0,3,1
+1120,Printer is offline and the team cannot print,hardware,3,0,0,4,7,0,2,0
+1121,Employee laptop will not power on,hardware,12,0,0,3,9,0,5,1
+1122,Desktop application freezes every few minutes The service is currently unavailable.,software,20,1,0,10,6,0,0,1
+1123,Network is very slow during business hours This has happened before.,network,50,0,1,24,3,0,5,1
+1124,User account appears to be disabled The service is currently unavailable. This has happened before.,account,5,1,1,12,6,0,0,1
+1125,User account appears to be disabled,account,8,0,0,2,6,0,4,0
+1126,Printer is offline and the team cannot print,hardware,1,0,0,2,8,0,0,1
+1127,Users get an error when saving their work This has happened before.,software,12,0,1,2,2,0,0,0
+1128,Application crashes when opening a customer record This has happened before.,software,5,0,1,6,7,0,7,0
+1129,Wi-Fi is unavailable on one floor This has happened before.,network,1,0,1,24,2,0,4,1
+1130,Office internet keeps disconnecting for multiple users The service is currently unavailable. This has happened before.,network,8,1,1,6,6,0,2,1
+1131,Keyboard and mouse stop responding,hardware,1,0,0,2,8,0,4,0
+1132,Application crashes when opening a customer record This has happened before.,software,2,0,1,5,2,1,3,0
+1133,VPN connection fails and users cannot access internal systems The service is currently unavailable. This has happened before.,network,3,1,1,2,2,0,2,0
+1134,Cannot connect to the company server,network,30,0,0,5,4,0,2,0
+1135,VPN connection fails and users cannot access internal systems This has happened before.,network,20,0,1,2,10,0,4,1
+1136,Employee laptop will not power on,hardware,12,0,0,1,2,1,5,0
+1137,New version of the software is not loading This has happened before.,software,20,0,1,12,4,1,0,1
+1138,Cannot connect to the company server,network,50,0,0,10,4,0,0,0
+1139,Network is very slow during business hours,network,20,0,0,3,10,1,10,1
+1140,Two-factor authentication code is not arriving This has happened before.,account,5,0,1,8,5,0,0,0
+1141,Users get an error when saving their work,software,80,0,0,1,6,0,1,0
+1142,Users get an error when saving their work,software,1,0,0,6,4,0,3,0
+1143,Printer is offline and the team cannot print,hardware,5,0,0,4,6,0,0,0
+1144,User account appears to be disabled,account,2,0,0,1,2,0,0,0
+1145,User cannot log in after resetting the password,account,20,0,0,12,8,0,3,1
+1146,Network is very slow during business hours,network,1,0,0,4,2,1,2,0
+1147,Office internet keeps disconnecting for multiple users,network,50,0,0,8,7,0,4,1
+1148,New version of the software is not loading,software,3,0,0,4,8,0,5,0
+1149,Several employees are locked out of their accounts,account,50,0,0,10,7,0,7,0
+1150,User cannot log in after resetting the password This has happened before.,account,30,0,1,5,9,0,4,1
+1151,Users get an error when saving their work,software,8,0,0,2,7,0,10,0
+1152,Several employees are locked out of their accounts,account,1,0,0,24,2,0,10,0
+1153,Keyboard and mouse stop responding,hardware,8,0,0,6,1,0,2,0
+1154,Password reset link does not work,account,1,0,0,24,2,1,7,0
+1155,Cannot connect to the company server,network,50,0,0,2,7,1,0,0
+1156,User cannot log in after resetting the password,account,3,0,0,24,9,0,5,0
+1157,Users get an error when saving their work This has happened before.,software,2,0,1,2,8,0,1,0
+1158,Office internet keeps disconnecting for multiple users The service is currently unavailable. This has happened before.,network,3,1,1,8,1,0,1,1
+1159,Users get an error when saving their work This has happened before.,software,30,0,1,24,6,0,4,1
+1160,Password reset link does not work,account,1,0,0,12,8,0,2,0
+1161,Users get an error when saving their work The service is currently unavailable.,software,30,1,0,8,1,0,4,1
+1162,Users get an error when saving their work This has happened before.,software,3,0,1,8,3,0,0,0
+1163,Monitor is flickering and becomes unusable,hardware,30,0,0,1,8,0,1,0
+1164,Office internet keeps disconnecting for multiple users This has happened before.,network,12,0,1,2,5,1,5,0
+1165,Monitor is flickering and becomes unusable The service is currently unavailable.,hardware,50,1,0,8,2,0,5,1
+1166,Office internet keeps disconnecting for multiple users This has happened before.,network,20,0,1,6,6,0,2,0
+1167,Several employees are locked out of their accounts The service is currently unavailable. This has happened before.,account,1,1,1,24,5,0,0,1
+1168,Several employees are locked out of their accounts This has happened before.,account,1,0,1,1,8,0,0,0
+1169,Keyboard and mouse stop responding This has happened before.,hardware,1,0,1,12,9,0,5,1
+1170,Keyboard and mouse stop responding,hardware,2,0,0,5,5,0,7,0
+1171,Office internet keeps disconnecting for multiple users The service is currently unavailable.,network,8,1,0,3,7,0,1,0
+1172,VPN connection fails and users cannot access internal systems The service is currently unavailable. This has happened before.,network,80,1,1,12,1,0,4,1
+1173,Wi-Fi is unavailable on one floor The service is currently unavailable.,network,80,1,0,4,3,0,7,1
+1174,Desktop application freezes every few minutes,software,1,0,0,3,6,0,1,0
+1175,Application crashes when opening a customer record,software,50,0,0,1,10,0,2,0
+1176,Two-factor authentication code is not arriving,account,50,0,0,24,4,0,1,0
+1177,Wi-Fi is unavailable on one floor The service is currently unavailable.,network,8,1,0,2,10,1,0,1
+1178,Software update failed and the app will not start,software,2,0,0,5,7,0,10,0
+1179,Wi-Fi is unavailable on one floor This has happened before.,network,1,0,1,12,3,0,4,0
+1180,Keyboard and mouse stop responding,hardware,3,0,0,2,6,0,2,0
+1181,Software update failed and the app will not start,software,1,0,0,1,3,1,5,0
+1182,Software update failed and the app will not start,software,1,0,0,6,9,0,2,0
+1183,Employee laptop will not power on,hardware,50,0,0,2,5,0,7,0
+1184,Users get an error when saving their work The service is currently unavailable.,software,20,1,0,24,4,0,2,1
+1185,Printer is offline and the team cannot print The service is currently unavailable.,hardware,80,1,0,3,2,0,10,1
+1186,Several employees are locked out of their accounts The service is currently unavailable. This has happened before.,account,1,1,1,1,6,0,5,1
+1187,Network is very slow during business hours,network,5,0,0,2,8,1,5,0
+1188,Network is very slow during business hours,network,5,0,0,10,8,1,0,1
+1189,Software update failed and the app will not start This has happened before.,software,1,0,1,2,10,0,0,0
+1190,Monitor is flickering and becomes unusable,hardware,30,0,0,1,10,0,0,0
+1191,Several employees are locked out of their accounts,account,1,0,0,8,7,0,5,0
+1192,Application crashes when opening a customer record,software,12,0,0,2,7,0,1,0
+1193,Desktop application freezes every few minutes,software,5,0,0,8,10,0,0,0
+1194,Two-factor authentication code is not arriving,account,8,0,0,2,10,0,1,0
+1195,Wi-Fi is unavailable on one floor This has happened before.,network,8,0,1,24,2,1,1,0
+1196,Password reset link does not work,account,12,0,0,10,3,0,2,1
+1197,Keyboard and mouse stop responding This has happened before.,hardware,1,0,1,3,10,0,1,0
+1198,User cannot log in after resetting the password,account,80,0,0,6,2,0,5,0
+1199,Wi-Fi is unavailable on one floor,network,3,0,0,1,4,0,7,0
+1200,New version of the software is not loading This has happened before.,software,30,0,1,1,8,0,0,1
+1201,User cannot log in after resetting the password,account,12,0,0,10,2,0,2,0
+1202,Cannot connect to the company server The service is currently unavailable.,network,20,1,0,6,7,0,0,1
+1203,Monitor is flickering and becomes unusable,hardware,1,0,0,1,3,0,0,0
+1204,User account appears to be disabled This has happened before.,account,12,0,1,12,10,1,7,1
+1205,Network is very slow during business hours,network,80,0,0,2,8,0,0,0
+1206,Users get an error when saving their work This has happened before.,software,5,0,1,3,5,0,0,0
+1207,Network is very slow during business hours,network,80,0,0,4,4,0,0,0
+1208,Cannot connect to the company server This has happened before.,network,3,0,1,5,3,0,2,0
+1209,Users get an error when saving their work This has happened before.,software,1,0,1,10,4,0,4,0
+1210,Employee laptop will not power on,hardware,1,0,0,5,8,0,0,0
+1211,Password reset link does not work The service is currently unavailable. This has happened before.,account,5,1,1,2,2,0,3,0
+1212,User cannot log in after resetting the password The service is currently unavailable.,account,3,1,0,4,5,0,0,0
+1213,Password reset link does not work,account,8,0,0,1,2,0,4,0
+1214,User account appears to be disabled The service is currently unavailable.,account,1,1,0,2,1,0,2,0
+1215,User account appears to be disabled The service is currently unavailable.,account,20,1,0,1,6,0,0,1
+1216,Password reset link does not work The service is currently unavailable. This has happened before.,account,20,1,1,12,4,0,2,1
+1217,Software update failed and the app will not start,software,5,0,0,8,7,0,10,0
+1218,Several office computers are overheating This has happened before.,hardware,5,0,1,1,10,0,2,0
+1219,New version of the software is not loading,software,20,0,0,2,6,1,1,0
+1220,User account appears to be disabled,account,30,0,0,3,10,0,0,0
+1221,Wi-Fi is unavailable on one floor This has happened before.,network,3,0,1,3,2,0,1,0
+1222,Several employees are locked out of their accounts,account,8,0,0,12,5,0,3,0
+1223,Keyboard and mouse stop responding This has happened before.,hardware,3,0,1,12,3,1,2,0
+1224,User account appears to be disabled The service is currently unavailable.,account,1,1,0,3,4,0,1,0
+1225,Several office computers are overheating,hardware,30,0,0,1,4,0,10,0
+1226,New version of the software is not loading,software,80,0,0,5,8,0,7,1
+1227,Printer is offline and the team cannot print,hardware,2,0,0,1,8,0,10,1
+1228,Wi-Fi is unavailable on one floor,network,5,0,0,8,10,0,7,1
+1229,User cannot log in after resetting the password,account,20,0,0,1,10,0,1,0
+1230,Users get an error when saving their work,software,1,0,0,8,2,0,7,0
+1231,Software update failed and the app will not start This has happened before.,software,1,0,1,24,2,0,2,0
+1232,Application crashes when opening a customer record,software,3,0,0,12,10,0,5,0
+1233,VPN connection fails and users cannot access internal systems The service is currently unavailable.,network,1,1,0,1,3,0,3,0
+1234,Keyboard and mouse stop responding This has happened before.,hardware,50,0,1,2,4,0,7,0
+1235,Network is very slow during business hours The service is currently unavailable.,network,2,1,0,2,9,0,10,1
+1236,Keyboard and mouse stop responding The service is currently unavailable.,hardware,8,1,0,1,5,1,2,0
+1237,Desktop application freezes every few minutes,software,12,0,0,10,3,0,0,0
+1238,Several office computers are overheating,hardware,1,0,0,5,4,1,7,0
+1239,Software update failed and the app will not start,software,20,0,0,8,7,0,0,0
+1240,Office internet keeps disconnecting for multiple users,network,12,0,0,5,3,0,2,0
+1241,Printer is offline and the team cannot print,hardware,12,0,0,3,4,0,0,0
+1242,New version of the software is not loading,software,1,0,0,2,2,1,1,0
+1243,Employee laptop will not power on,hardware,1,0,0,1,9,0,10,0
+1244,Application crashes when opening a customer record,software,8,0,0,4,3,0,2,0
+1245,Printer is offline and the team cannot print,hardware,2,0,0,10,6,0,1,0
+1246,Keyboard and mouse stop responding,hardware,30,0,0,5,4,0,2,1
+1247,User account appears to be disabled This has happened before.,account,50,0,1,2,2,0,5,0
+1248,Keyboard and mouse stop responding,hardware,5,0,0,1,6,0,1,0
+1249,Printer is offline and the team cannot print,hardware,20,0,0,1,8,0,1,0
+1250,Several office computers are overheating The service is currently unavailable.,hardware,2,1,0,24,4,0,2,1
+1251,Several employees are locked out of their accounts,account,50,0,0,2,3,0,0,0
+1252,Password reset link does not work,account,1,0,0,6,9,0,5,0
+1253,Printer is offline and the team cannot print This has happened before.,hardware,20,0,1,5,1,0,3,0
+1254,User account appears to be disabled This has happened before.,account,3,0,1,2,4,0,3,0
+1255,Wi-Fi is unavailable on one floor,network,3,0,0,2,7,0,2,0
+1256,Users get an error when saving their work,software,3,0,0,5,2,1,2,1
+1257,Two-factor authentication code is not arriving This has happened before.,account,3,0,1,5,5,0,2,0
+1258,VPN connection fails and users cannot access internal systems The service is currently unavailable. This has happened before.,network,3,1,1,2,1,1,10,1
+1259,Software update failed and the app will not start This has happened before.,software,2,0,1,2,2,0,0,0
+1260,Printer is offline and the team cannot print,hardware,20,0,0,10,5,0,0,0
+1261,Application crashes when opening a customer record,software,1,0,0,1,1,0,7,0
+1262,Several office computers are overheating,hardware,12,0,0,1,8,0,4,0
+1263,Password reset link does not work The service is currently unavailable.,account,1,1,0,2,5,0,0,0
+1264,Several office computers are overheating The service is currently unavailable. This has happened before.,hardware,12,1,1,12,1,1,4,1
+1265,VPN connection fails and users cannot access internal systems,network,1,0,0,10,4,0,1,0
+1266,Several office computers are overheating,hardware,80,0,0,3,6,0,7,1
+1267,Cannot connect to the company server,network,80,0,0,6,9,0,0,0
+1268,Several office computers are overheating,hardware,2,0,0,8,9,0,0,0
+1269,Wi-Fi is unavailable on one floor The service is currently unavailable.,network,2,1,0,4,5,0,0,0
+1270,User account appears to be disabled This has happened before.,account,1,0,1,8,8,0,7,1
+1271,Keyboard and mouse stop responding,hardware,5,0,0,24,3,0,4,0
+1272,Desktop application freezes every few minutes,software,30,0,0,1,9,0,2,0
+1273,Users get an error when saving their work,software,3,0,0,5,7,0,10,0
+1274,Several office computers are overheating,hardware,5,0,0,1,2,1,1,0
+1275,Network is very slow during business hours The service is currently unavailable. This has happened before.,network,1,1,1,4,5,0,4,1
+1276,User account appears to be disabled,account,5,0,0,5,9,0,4,0
+1277,Desktop application freezes every few minutes,software,12,0,0,1,4,1,7,0
+1278,New version of the software is not loading,software,20,0,0,5,2,0,5,0
+1279,Network is very slow during business hours,network,5,0,0,24,1,1,5,0
+1280,Office internet keeps disconnecting for multiple users,network,20,0,0,5,6,0,2,0
+1281,Printer is offline and the team cannot print,hardware,2,0,0,2,10,0,2,1
+1282,Printer is offline and the team cannot print The service is currently unavailable.,hardware,8,1,0,2,9,0,0,1
+1283,Wi-Fi is unavailable on one floor,network,2,0,0,3,10,0,1,1
+1284,Monitor is flickering and becomes unusable,hardware,12,0,0,24,3,0,1,1
+1285,Desktop application freezes every few minutes,software,80,0,0,2,3,0,1,0
+1286,Two-factor authentication code is not arriving This has happened before.,account,1,0,1,2,1,0,10,0
+1287,Monitor is flickering and becomes unusable,hardware,20,0,0,1,6,0,10,0
+1288,Monitor is flickering and becomes unusable,hardware,80,0,0,3,9,0,7,1
+1289,Network is very slow during business hours The service is currently unavailable.,network,50,1,0,4,1,0,1,1
+1290,Cannot connect to the company server This has happened before.,network,30,0,1,3,5,0,2,0
+1291,Wi-Fi is unavailable on one floor,network,3,0,0,5,7,0,0,0
+1292,Application crashes when opening a customer record This has happened before.,software,2,0,1,24,9,0,4,1
+1293,Office internet keeps disconnecting for multiple users The service is currently unavailable. This has happened before.,network,3,1,1,4,7,0,4,1
+1294,Software update failed and the app will not start,software,5,0,0,4,9,0,4,1
+1295,Cannot connect to the company server This has happened before.,network,1,0,1,2,2,0,3,0
+1296,Software update failed and the app will not start,software,1,0,0,6,7,0,7,0
+1297,Desktop application freezes every few minutes,software,20,0,0,3,3,0,2,0
+1298,Cannot connect to the company server The service is currently unavailable.,network,1,1,0,24,9,0,0,1
+1299,Desktop application freezes every few minutes This has happened before.,software,2,0,1,4,7,0,4,0
+1300,Two-factor authentication code is not arriving,account,1,0,0,5,6,0,0,0
+1301,New version of the software is not loading,software,5,0,0,3,2,0,5,0
+1302,VPN connection fails and users cannot access internal systems,network,1,0,0,5,6,0,4,0
+1303,User cannot log in after resetting the password This has happened before.,account,50,0,1,1,7,0,7,0
+1304,Wi-Fi is unavailable on one floor This has happened before.,network,2,0,1,3,6,0,10,0
+1305,Several office computers are overheating,hardware,12,0,0,1,9,1,1,0
+1306,Application crashes when opening a customer record,software,1,0,0,5,4,0,10,0
+1307,Application crashes when opening a customer record This has happened before.,software,1,0,1,24,10,1,5,1
+1308,Password reset link does not work,account,3,0,0,6,2,0,1,0
+1309,Cannot connect to the company server The service is currently unavailable.,network,1,1,0,2,2,0,2,0
+1310,Wi-Fi is unavailable on one floor The service is currently unavailable.,network,1,1,0,24,5,0,2,1
+1311,Monitor is flickering and becomes unusable,hardware,1,0,0,5,1,0,3,0
+1312,Cannot connect to the company server The service is currently unavailable.,network,1,1,0,12,7,1,2,1
+1313,User cannot log in after resetting the password The service is currently unavailable.,account,1,1,0,10,5,0,5,1
+1314,Several office computers are overheating The service is currently unavailable.,hardware,1,1,0,8,2,0,5,1
+1315,Network is very slow during business hours,network,1,0,0,10,5,1,7,0
+1316,User account appears to be disabled,account,3,0,0,2,2,0,5,0
+1317,Desktop application freezes every few minutes,software,5,0,0,12,3,1,0,0
+1318,New version of the software is not loading The service is currently unavailable.,software,12,1,0,4,9,0,0,1
+1319,Password reset link does not work The service is currently unavailable. This has happened before.,account,8,1,1,10,9,0,2,0
+1320,Several office computers are overheating,hardware,3,0,0,2,1,0,1,1
+1321,Keyboard and mouse stop responding,hardware,1,0,0,12,7,0,0,0
+1322,Two-factor authentication code is not arriving,account,5,0,0,2,3,0,10,0
+1323,Application crashes when opening a customer record This has happened before.,software,20,0,1,4,7,1,5,1
+1324,User account appears to be disabled,account,1,0,0,24,4,0,5,0
+1325,Desktop application freezes every few minutes,software,8,0,0,2,8,0,1,0
+1326,Monitor is flickering and becomes unusable The service is currently unavailable.,hardware,20,1,0,8,5,0,10,1
+1327,Network is very slow during business hours The service is currently unavailable.,network,20,1,0,6,2,0,2,1
+1328,Several employees are locked out of their accounts,account,8,0,0,24,3,0,0,0
+1329,Printer is offline and the team cannot print The service is currently unavailable.,hardware,3,1,0,2,1,0,5,0
+1330,Two-factor authentication code is not arriving This has happened before.,account,2,0,1,1,8,0,4,0
+1331,Two-factor authentication code is not arriving This has happened before.,account,80,0,1,2,10,0,2,1
+1332,Password reset link does not work,account,1,0,0,2,4,0,1,0
+1333,Cannot connect to the company server,network,1,0,0,1,7,0,4,0
+1334,Application crashes when opening a customer record This has happened before.,software,5,0,1,24,6,1,4,0
+1335,Desktop application freezes every few minutes This has happened before.,software,30,0,1,1,3,0,1,0
+1336,Keyboard and mouse stop responding,hardware,2,0,0,4,1,1,4,1
+1337,Desktop application freezes every few minutes,software,80,0,0,3,1,0,7,0
+1338,Several office computers are overheating This has happened before.,hardware,20,0,1,8,1,1,1,1
+1339,Office internet keeps disconnecting for multiple users,network,8,0,0,12,3,0,0,0
+1340,Several employees are locked out of their accounts,account,1,0,0,3,1,0,3,0
+1341,Printer is offline and the team cannot print The service is currently unavailable.,hardware,3,1,0,5,7,1,1,0
+1342,Password reset link does not work,account,1,0,0,2,2,1,4,0
+1343,User account appears to be disabled This has happened before.,account,1,0,1,8,7,0,5,0
+1344,User account appears to be disabled This has happened before.,account,1,0,1,1,3,0,5,0
+1345,Two-factor authentication code is not arriving This has happened before.,account,1,0,1,1,6,0,4,0
+1346,Monitor is flickering and becomes unusable This has happened before.,hardware,20,0,1,1,7,0,7,0
+1347,Two-factor authentication code is not arriving,account,1,0,0,6,9,1,2,0
+1348,Application crashes when opening a customer record This has happened before.,software,1,0,1,8,5,0,0,0
+1349,Users get an error when saving their work,software,1,0,0,5,8,0,7,0
+1350,Cannot connect to the company server,network,5,0,0,5,2,0,2,0
+1351,Software update failed and the app will not start This has happened before.,software,3,0,1,2,3,1,0,0
+1352,Desktop application freezes every few minutes,software,50,0,0,12,1,1,2,0
+1353,Password reset link does not work,account,2,0,0,2,1,1,2,0
+1354,User cannot log in after resetting the password,account,12,0,0,2,10,1,2,0
+1355,Users get an error when saving their work This has happened before.,software,50,0,1,12,5,0,2,0
+1356,Users get an error when saving their work This has happened before.,software,3,0,1,5,6,0,5,0
+1357,Users get an error when saving their work,software,50,0,0,4,4,0,5,0
+1358,Cannot connect to the company server The service is currently unavailable. This has happened before.,network,1,1,1,5,3,0,0,0
+1359,Users get an error when saving their work,software,1,0,0,24,5,0,3,0
+1360,Office internet keeps disconnecting for multiple users This has happened before.,network,1,0,1,2,2,0,1,0
+1361,Several employees are locked out of their accounts,account,1,0,0,8,8,0,2,0
+1362,Employee laptop will not power on The service is currently unavailable.,hardware,12,1,0,2,6,0,10,0
+1363,Cannot connect to the company server,network,50,0,0,4,5,0,3,0
+1364,User account appears to be disabled,account,1,0,0,10,6,1,1,0
+1365,Several office computers are overheating,hardware,80,0,0,5,10,0,10,1
+1366,Several employees are locked out of their accounts,account,12,0,0,8,3,0,1,0
+1367,Wi-Fi is unavailable on one floor,network,50,0,0,2,7,0,5,1
+1368,Employee laptop will not power on This has happened before.,hardware,1,0,1,6,3,0,1,0
+1369,Network is very slow during business hours The service is currently unavailable.,network,8,1,0,4,3,0,7,0
+1370,Employee laptop will not power on,hardware,3,0,0,6,3,0,5,0
+1371,VPN connection fails and users cannot access internal systems,network,1,0,0,1,8,0,3,1
+1372,New version of the software is not loading,software,2,0,0,3,8,0,5,0
+1373,User cannot log in after resetting the password This has happened before.,account,2,0,1,5,9,0,1,0
+1374,Application crashes when opening a customer record,software,5,0,0,24,2,1,1,0
+1375,Keyboard and mouse stop responding The service is currently unavailable.,hardware,1,1,0,10,6,1,0,1
+1376,New version of the software is not loading This has happened before.,software,12,0,1,5,3,0,4,0
+1377,Several office computers are overheating The service is currently unavailable.,hardware,50,1,0,5,1,0,2,0
+1378,Monitor is flickering and becomes unusable,hardware,1,0,0,4,1,0,7,0
+1379,Monitor is flickering and becomes unusable,hardware,12,0,0,1,2,0,1,0
+1380,Cannot connect to the company server This has happened before.,network,5,0,1,12,7,0,3,0
+1381,VPN connection fails and users cannot access internal systems The service is currently unavailable.,network,1,1,0,12,9,0,5,0
+1382,Users get an error when saving their work,software,30,0,0,4,6,0,4,0
+1383,VPN connection fails and users cannot access internal systems The service is currently unavailable.,network,20,1,0,24,9,0,1,1
+1384,Software update failed and the app will not start,software,1,0,0,2,3,0,4,0
+1385,VPN connection fails and users cannot access internal systems The service is currently unavailable. This has happened before.,network,3,1,1,1,9,0,7,1
+1386,Network is very slow during business hours,network,3,0,0,1,8,0,0,0
+1387,Keyboard and mouse stop responding This has happened before.,hardware,20,0,1,2,3,0,7,0
+1388,Monitor is flickering and becomes unusable,hardware,5,0,0,8,3,0,0,0
+1389,VPN connection fails and users cannot access internal systems This has happened before.,network,1,0,1,8,2,0,1,0
+1390,Two-factor authentication code is not arriving,account,20,0,0,6,6,0,3,0
+1391,Employee laptop will not power on,hardware,1,0,0,2,2,0,2,0
+1392,Users get an error when saving their work,software,3,0,0,1,4,1,10,0
+1393,Desktop application freezes every few minutes,software,20,0,0,3,5,0,2,0
+1394,Cannot connect to the company server The service is currently unavailable. This has happened before.,network,1,1,1,10,3,0,2,1
+1395,Software update failed and the app will not start,software,5,0,0,8,4,1,7,0
+1396,Several employees are locked out of their accounts This has happened before.,account,2,0,1,1,8,1,10,1
+1397,Office internet keeps disconnecting for multiple users,network,30,0,0,1,5,0,2,0
+1398,Users get an error when saving their work This has happened before.,software,8,0,1,24,5,0,3,0
+1399,User account appears to be disabled The service is currently unavailable.,account,1,1,0,1,7,0,4,0
+1400,Network is very slow during business hours The service is currently unavailable. This has happened before.,network,50,1,1,8,2,0,3,1
+1401,User account appears to be disabled,account,2,0,0,3,8,0,0,0
+1402,Password reset link does not work This has happened before.,account,80,0,1,10,7,1,7,1
+1403,Several office computers are overheating This has happened before.,hardware,50,0,1,3,8,0,10,1
+1404,Cannot connect to the company server This has happened before.,network,1,0,1,4,9,0,5,0
+1405,Network is very slow during business hours The service is currently unavailable. This has happened before.,network,30,1,1,2,9,0,2,1
+1406,Password reset link does not work This has happened before.,account,5,0,1,10,5,0,2,0
+1407,User cannot log in after resetting the password,account,5,0,0,2,6,0,10,0
+1408,VPN connection fails and users cannot access internal systems,network,1,0,0,12,6,1,1,0
+1409,Wi-Fi is unavailable on one floor,network,12,0,0,8,5,0,1,0
+1410,VPN connection fails and users cannot access internal systems,network,5,0,0,2,3,0,0,0
+1411,Keyboard and mouse stop responding,hardware,50,0,0,5,8,0,4,1
+1412,Monitor is flickering and becomes unusable,hardware,2,0,0,5,1,0,4,0
+1413,New version of the software is not loading,software,5,0,0,2,5,0,7,0
+1414,Several office computers are overheating This has happened before.,hardware,3,0,1,1,7,0,10,0
+1415,Network is very slow during business hours The service is currently unavailable.,network,50,1,0,10,4,0,4,1
+1416,User account appears to be disabled This has happened before.,account,1,0,1,5,1,0,1,0
+1417,Two-factor authentication code is not arriving The service is currently unavailable.,account,1,1,0,10,1,0,1,0
+1418,VPN connection fails and users cannot access internal systems,network,3,0,0,1,1,0,1,0
+1419,User account appears to be disabled,account,30,0,0,3,10,0,2,0
+1420,Monitor is flickering and becomes unusable,hardware,20,0,0,12,8,0,1,1
+1421,Keyboard and mouse stop responding,hardware,1,0,0,5,7,0,2,0
+1422,Network is very slow during business hours,network,2,0,0,1,4,0,4,0
+1423,Wi-Fi is unavailable on one floor This has happened before.,network,1,0,1,8,4,0,1,0
+1424,Two-factor authentication code is not arriving The service is currently unavailable.,account,1,1,0,2,2,0,4,0
+1425,Network is very slow during business hours,network,1,0,0,3,8,0,2,0
+1426,Cannot connect to the company server This has happened before.,network,3,0,1,8,6,0,5,0
+1427,Several office computers are overheating This has happened before.,hardware,8,0,1,2,3,0,2,0
+1428,VPN connection fails and users cannot access internal systems The service is currently unavailable.,network,80,1,0,2,9,0,3,1
+1429,Password reset link does not work,account,3,0,0,8,6,0,4,0
+1430,Several office computers are overheating,hardware,5,0,0,12,7,0,7,1
+1431,VPN connection fails and users cannot access internal systems,network,1,0,0,12,10,0,0,0
+1432,Password reset link does not work This has happened before.,account,2,0,1,3,6,0,5,0
+1433,Users get an error when saving their work,software,1,0,0,6,7,0,0,0
+1434,Several office computers are overheating,hardware,30,0,0,1,2,0,5,0
+1435,Office internet keeps disconnecting for multiple users This has happened before.,network,5,0,1,1,1,0,3,0
+1436,Software update failed and the app will not start This has happened before.,software,1,0,1,2,2,1,10,0
+1437,Password reset link does not work,account,12,0,0,1,7,0,10,0
+1438,Cannot connect to the company server,network,5,0,0,2,5,0,10,0
+1439,Employee laptop will not power on,hardware,12,0,0,2,3,0,10,0
+1440,Application crashes when opening a customer record This has happened before.,software,20,0,1,5,2,0,1,0
+1441,Employee laptop will not power on,hardware,12,0,0,2,2,0,1,0
+1442,Desktop application freezes every few minutes This has happened before.,software,2,0,1,1,5,0,10,0
+1443,Password reset link does not work,account,5,0,0,3,6,0,0,0
+1444,User account appears to be disabled This has happened before.,account,20,0,1,1,7,0,1,0
+1445,Several office computers are overheating,hardware,8,0,0,4,8,0,4,0
+1446,Desktop application freezes every few minutes This has happened before.,software,30,0,1,10,1,1,7,1
+1447,Desktop application freezes every few minutes,software,20,0,0,8,1,0,3,0
+1448,New version of the software is not loading,software,30,0,0,1,8,0,2,0
+1449,Application crashes when opening a customer record The service is currently unavailable. This has happened before.,software,8,1,1,4,4,0,2,0
+1450,User account appears to be disabled,account,1,0,0,3,2,0,2,0
+1451,Password reset link does not work,account,30,0,0,4,9,0,10,1
+1452,User cannot log in after resetting the password This has happened before.,account,2,0,1,10,5,0,2,0
+1453,Two-factor authentication code is not arriving,account,3,0,0,1,9,1,0,1
+1454,Printer is offline and the team cannot print,hardware,2,0,0,2,1,0,5,0
+1455,Keyboard and mouse stop responding This has happened before.,hardware,30,0,1,4,1,0,10,0
+1456,Monitor is flickering and becomes unusable This has happened before.,hardware,1,0,1,8,4,0,5,0
+1457,Password reset link does not work,account,1,0,0,8,9,0,1,0
+1458,Several office computers are overheating,hardware,8,0,0,2,1,0,2,0
+1459,Several employees are locked out of their accounts The service is currently unavailable.,account,1,1,0,2,10,0,0,1
+1460,New version of the software is not loading,software,8,0,0,2,4,0,4,0
+1461,Printer is offline and the team cannot print This has happened before.,hardware,30,0,1,12,8,1,7,1
+1462,Employee laptop will not power on This has happened before.,hardware,5,0,1,24,1,0,5,1
+1463,User account appears to be disabled,account,50,0,0,12,6,0,1,0
+1464,Several office computers are overheating This has happened before.,hardware,50,0,1,1,6,0,7,1
+1465,Desktop application freezes every few minutes,software,2,0,0,12,6,1,0,0
+1466,VPN connection fails and users cannot access internal systems This has happened before.,network,5,0,1,4,5,0,2,0
+1467,User cannot log in after resetting the password,account,80,0,0,2,3,1,2,1
+1468,Employee laptop will not power on,hardware,80,0,0,5,9,0,7,1
+1469,Employee laptop will not power on This has happened before.,hardware,20,0,1,5,5,0,7,0
+1470,Desktop application freezes every few minutes,software,30,0,0,3,9,1,1,1
+1471,Application crashes when opening a customer record,software,20,0,0,1,7,0,5,1
+1472,Monitor is flickering and becomes unusable,hardware,20,0,0,2,7,0,3,1
+1473,Password reset link does not work,account,1,0,0,4,6,1,0,0
+1474,Employee laptop will not power on This has happened before.,hardware,30,0,1,24,3,0,5,1
+1475,Password reset link does not work This has happened before.,account,50,0,1,4,3,0,4,0
+1476,Monitor is flickering and becomes unusable,hardware,20,0,0,2,3,0,7,0
+1477,Keyboard and mouse stop responding,hardware,1,0,0,1,2,1,0,0
+1478,Cannot connect to the company server The service is currently unavailable.,network,8,1,0,5,5,0,1,0
+1479,VPN connection fails and users cannot access internal systems,network,1,0,0,1,9,0,1,0
+1480,Several employees are locked out of their accounts,account,3,0,0,8,6,0,4,0
+1481,Network is very slow during business hours This has happened before.,network,20,0,1,24,3,0,3,1
+1482,Office internet keeps disconnecting for multiple users,network,1,0,0,2,5,0,5,0
+1483,Printer is offline and the team cannot print This has happened before.,hardware,1,0,1,6,6,0,5,0
+1484,User cannot log in after resetting the password,account,80,0,0,1,2,0,2,0
+1485,Wi-Fi is unavailable on one floor The service is currently unavailable.,network,50,1,0,2,6,0,4,1
+1486,Wi-Fi is unavailable on one floor,network,2,0,0,10,2,0,0,0
+1487,Two-factor authentication code is not arriving The service is currently unavailable. This has happened before.,account,80,1,1,8,4,0,7,1
+1488,Printer is offline and the team cannot print,hardware,8,0,0,2,5,0,10,0
+1489,New version of the software is not loading,software,20,0,0,10,1,0,1,0
+1490,Keyboard and mouse stop responding,hardware,30,0,0,4,10,0,10,1
+1491,Software update failed and the app will not start This has happened before.,software,12,0,1,12,2,0,7,0
+1492,Application crashes when opening a customer record This has happened before.,software,1,0,1,2,10,0,0,0
+1493,Keyboard and mouse stop responding,hardware,5,0,0,2,1,0,2,0
+1494,Desktop application freezes every few minutes This has happened before.,software,50,0,1,5,5,0,1,0
+1495,Software update failed and the app will not start This has happened before.,software,8,0,1,3,4,0,4,1
+1496,Monitor is flickering and becomes unusable The service is currently unavailable.,hardware,5,1,0,2,5,0,0,0
+1497,Monitor is flickering and becomes unusable,hardware,20,0,0,6,7,0,2,0
+1498,Network is very slow during business hours The service is currently unavailable.,network,12,1,0,4,4,0,10,0
+1499,Password reset link does not work The service is currently unavailable.,account,30,1,0,1,3,1,10,1
+1500,Application crashes when opening a customer record This has happened before.,software,5,0,1,3,3,1,4,0

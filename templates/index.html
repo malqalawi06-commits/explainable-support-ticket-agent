@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explainable IT Support Agent</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --success-bg: #f0fdf4;
+            --success-border: #bbf7d0;
+            --warning-bg: #fffbeb;
+            --warning-border: #fef3c7;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        header h2 {
+            font-size: 2rem;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        textarea {
+            width: 100%;
+            height: 130px;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            resize: vertical;
+            box-sizing: border-box;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+
+        button:hover {
+            background-color: var(--primary-hover);
+        }
+
+        button:active {
+            transform: translateY(1px);
+        }
+
+        .alert-box {
+            background-color: var(--warning-bg);
+            border: 1px solid var(--warning-border);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+
+        .alert-box h3 {
+            margin-top: 0;
+            color: #b45309;
+            font-size: 1.1rem;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            margin-top: 14px;
+        }
+
+        .btn-approve {
+            background-color: #16a34a;
+        }
+        .btn-approve:hover {
+            background-color: #15803d;
+        }
+
+        .btn-cancel {
+            background-color: #dc2626;
+        }
+        .btn-cancel:hover {
+            background-color: #b91c1c;
+        }
+
+        .result-box h3, .trace-box h3 {
+            margin-top: 0;
+            font-size: 1.2rem;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 8px;
+            margin-bottom: 16px;
+        }
+
+        .result-content {
+            font-size: 1.05rem;
+            white-space: pre-wrap;
+            color: #334155;
+        }
+
+        .trace-item {
+            background: #f1f5f9;
+            border-left: 4px solid var(--primary);
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 12px;
+        }
+
+        .trace-item p {
+            margin: 4px 0;
+            font-size: 0.9rem;
+        }
+
+        pre {
+            background: #e2e8f0;
+            padding: 8px;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-size: 0.85rem;
+            margin: 6px 0 0 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h2>Explainable IT Support Agent</h2>
+            <p>Automated ticket categorization, XAI reasoning, and resource discovery.</p>
+        </header>
+
+        <div class="card">
+            <form method="POST">
+                <input type="hidden" name="action" value="analyze">
+                <label for="user_goal">Describe your support problem:</label>
+                <textarea name="user_goal" id="user_goal" required placeholder="Our company VPN is completely down and 40 employees cannot connect. It has been happening for 6 hours..."></textarea>
+                <button type="submit">Analyze Ticket</button>
+            </form>
+        </div>
+
+        {% if result %}
+            {% if result.pending_approval %}
+                <div class="alert-box">
+                    <h3>Action Required: High-Impact Escalation</h3>
+                    <p>The agent has recommended routing this ticket to: <strong>{{ result.pending_approval.team }}</strong></p>
+                    <div class="btn-group">
+                        <form method="POST" style="display:inline;">
+                            <input type="hidden" name="action" value="approve">
+                            <input type="hidden" name="issue_type" value="{{ result.pending_approval.kwargs.issue_type }}">
+                            <input type="hidden" name="priority" value="{{ result.pending_approval.kwargs.priority }}">
+                            <button type="submit" class="btn-approve">Approve Assignment</button>
+                        </form>
+                        <form method="POST" style="display:inline;">
+                            <input type="hidden" name="action" value="cancel">
+                            <button type="submit" class="btn-cancel">Cancel</button>
+                        </form>
+                    </div>
+                </div>
+            {% endif %}
+
+            <div class="card result-box">
+                <h3>Final Decision & Explanation</h3>
+                <div class="result-content">{{ result.final_answer }}</div>
+            </div>
+            
+            {% if result.steps %}
+                <div class="card trace-box">
+                    <h3>Agent Execution Trace</h3>
+                    {% for step in result.steps %}
+                        <div class="trace-item">
+                            <p><strong>Tool Executed:</strong> <code>{{ step.tool }}</code></p>
+                            <p><strong>Arguments:</strong></p>
+                            <pre>{{ step.arguments }}</pre>
+                            <p><strong>Result:</strong></p>
+                            <pre>{{ step.result }}</pre>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endif %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+flask
+groq
+pandas
+scikit-learn
+lime
+requests
+python-dotenv
